@@ -1,0 +1,3 @@
+# Solution
+
+In order to solve these problems, we propose the beRi suite of tools for managing R.  beRi is a set of Python packages which is composed of an R virtual environment manager (renv), an R installation manager, and an R utility tool for installing packages, managing native R configuration files, and setting up local CRAN-like repositories.  Since these packages will be developed as standalone or fully independent CLI’s, beRi will integrate these packages and complement their functionalities in a separate CLI.
